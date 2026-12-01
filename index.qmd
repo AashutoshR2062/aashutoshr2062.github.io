@@ -50,6 +50,7 @@ DFT　/　DFTB　/　W–C₆₀　/　Electronic structure
 | 身分 | 博士前期課程2年(M2) |
 | 専門 | DFT計算・DFTB計算 |
 | 研究キーワード | W–C₆₀、電場、電子状態 |
+| ORCID | [https://orcid.org/0009-0005-1863-5869](https://orcid.org/0009-0005-1863-5869) |
 
 :::
 ::::
