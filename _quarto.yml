@@ -1,0 +1,28 @@
+project:
+  type: website
+  output-dir: _site
+  render:
+    - index.qmd
+    - en/index.qmd
+  resources:
+    - assets/
+website:
+  site-url: https://mentascoala-web.github.io
+  title: "Hiroki Funata | 船田宙軌"
+  search: false
+  navbar: false
+  favicon: assets/favicon.svg
+format:
+  html:
+    theme: none
+    css: assets/styles.css
+    toc: false
+    anchor-sections: false
+    section-divs: false
+    title-block-banner: false
+    pagetitle: "Hiroki Funata | 船田宙軌"
+    html-math-method: plain
+    include-in-header:
+      text: |
+        <meta name="theme-color" content="#102b46">
+lang: ja
