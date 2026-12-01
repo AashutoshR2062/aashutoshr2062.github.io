@@ -75,7 +75,7 @@ Hiroki Funata [船田 宙軌]{.roman-name lang=ja}
 | | |
 |:--|:--|
 | Affiliation | Kindai University, graduate school |
-| Status | Graduate Student |
+| Status | Graduate Student M2 |
 | Methods | DFT and DFTB calculations |
 | Keywords | W–C₆₀, electric fields, electronic structure |
 
