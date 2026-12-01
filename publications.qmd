@@ -1,0 +1,46 @@
+---
+lang: ja
+pagetitle: "研究実績 | Hiroki Funata"
+description: "論文・学会発表・受賞について、情報を整備して掲載します。"
+---
+
+```{=html}
+<a class="skip-link" href="#main-content">本文へ移動</a>
+<header class="site-header"><a class="wordmark" href="./">Hiroki Funata<span>船田宙軌</span></a><nav aria-label="メインナビゲーション"><a href="index.html">ホーム</a><a href="research.html">研究紹介</a><a href="publications.html" aria-current="page">研究実績</a><a href="index.html#contact">連絡先</a><a class="language" href="en/publications.html" lang="en" hreflang="en">EN</a></nav></header>
+<main>
+```
+
+::: {.page-intro #main-content}
+[PUBLICATIONS]{.eyebrow}
+
+# 研究実績
+
+論文・学会発表・受賞について、情報を整備して掲載します。
+:::
+
+::: {.records}
+
+## 論文
+
+掲載準備中です。
+
+<!-- 確認済みの情報をここに記載し、上の「掲載準備中です。」を置き換えます。 -->
+
+## 学会発表
+
+掲載準備中です。
+
+<!-- 確認済みの情報をここに記載し、上の「掲載準備中です。」を置き換えます。 -->
+
+## 受賞
+
+掲載準備中です。
+
+<!-- 確認済みの情報をここに記載し、上の「掲載準備中です。」を置き換えます。 -->
+
+:::
+
+```{=html}
+</main>
+<footer class="site-footer"><span>Hiroki Funata · 船田宙軌</span><span>研究者個人サイト</span><a href="en/publications.html" lang="en" hreflang="en">English</a></footer>
+```

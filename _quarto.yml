@@ -4,10 +4,14 @@ project:
   render:
     - index.qmd
     - en/index.qmd
+    - research.qmd
+    - publications.qmd
+    - en/research.qmd
+    - en/publications.qmd
   resources:
     - assets/
 website:
-  site-url: https://mentascoala-web.github.io
+  site-url: https://hiroki-funata.github.io
   title: "Hiroki Funata | 船田宙軌"
   search: false
   navbar: false
