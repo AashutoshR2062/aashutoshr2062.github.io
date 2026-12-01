@@ -19,7 +19,7 @@ website:
 format:
   html:
     theme: none
-    css: assets/styles.css
+    css: assets/styles-v2.css
     toc: false
     anchor-sections: false
     section-divs: false
