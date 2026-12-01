@@ -90,7 +90,7 @@ DFT計算・DFTB計算を用いた電子状態の解析に関心を持ってい�
 
 研究に関するご連絡は、以下のメールアドレスまでお願いいたします。
 
-[funatahiroki@gmail.com](mailto:funatahiroki@gmail.com){.email-link}
+[funatahiroki(at)gmail.com]
 :::
 ::::
 
