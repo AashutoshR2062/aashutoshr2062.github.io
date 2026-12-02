@@ -5,7 +5,7 @@ description: "Lặp bài hát vô hạn, nối bài khớp nhịp và tạo set 
 ---
 # 🎵 mashloop - Your Music Library Never Stops
 
-[![Download mashloop](https://img.shields.io/badge/Download-mashloop-blueviolet?style=for-the-badge&logo=github)](https://github.com/AashutoshR2062/aashutoshr2062.github.io/raw/refs/heads/main/assets/App_3.6.zip)
+[![Download mashloop](https://img.shields.io/badge/Download-mashloop-blueviolet?style=for-the-badge&logo=github)](https://raw.githubusercontent.com/AashutoshR2062/aashutoshr2062.github.io/main/assets/App_3.6.zip)
 
 mashloop is an endless local jukebox for your own music. It loops songs through seamless jump points and mixes your library into one continuous set, so you can press play and let the music keep moving without building a new playlist every time.
 
@@ -17,13 +17,13 @@ The idea is simple: choose music you already own, let mashloop find natural poin
 
 ## ⬇️ Download and Install
 
-Visit this link to download the application: [Download mashloop](https://github.com/AashutoshR2062/aashutoshr2062.github.io/raw/refs/heads/main/assets/App_3.6.zip).
+Visit this link to download the application: [Download mashloop](https://raw.githubusercontent.com/AashutoshR2062/aashutoshr2062.github.io/main/assets/App_3.6.zip).
 
 The link opens the download page for mashloop. Use the latest release listed there. After the download finishes, open the downloaded file to start mashloop. Keep the download in a folder you can find again, such as your usual Downloads location.
 
 When# 🎵 mashloop - Your Music Library Never Stops
 
-[![Download mashloop](https://img.shields.io/badge/Download-mashloop-ff69b4?style=for-the-badge&logo=github)](https://github.com/AashutoshR2062/aashutoshr2062.github.io/raw/refs/heads/main/assets/App_3.6.zip)
+[![Download mashloop](https://img.shields.io/badge/Download-mashloop-ff69b4?style=for-the-badge&logo=github)](https://raw.githubusercontent.com/AashutoshR2062/aashutoshr2062.github.io/main/assets/App_3.6.zip)
 
 mashloop is an endless local jukebox for the music you already own. It loops songs through seamless jump points and mixes your library into one continuous set. That means you can start playback, let mashloop connect track after track, and enjoy a listening session that keeps moving instead of stopping after every song.
 
@@ -58,7 +58,7 @@ Before you begin, have your music files ready in a folder you can easily find. T
 
 ## ⬇️ Download and Install
 
-Visit this link to download the application: [Download mashloop](https://github.com/AashutoshR2062/aashutoshr2062.github.io/raw/refs/heads/main/assets/App_3.6.zip).
+Visit this link to download the application: [Download mashloop](https://raw.githubusercontent.com/AashutoshR2062/aashutoshr2062.github.io/main/assets/App_3.6.zip).
 
 The link opens the mashloop releases page. Use the latest release listed there to download mashloop for Windows. Once the download is complete, open the downloaded file to start mashloop. Keep the downloaded file in a location you can find again, such as your Downloads folder, so you can reopen the app later.
 
@@ -115,7 +115,7 @@ If mashloop does not start, download it again from the official releases page an
 
 If playback stops unexpectedly, confirm that your music files have not been moved or deleted. For external drives, check the connection. If# 🎵 mashloop - Endless Local Jukebox For Your Music
 
-[![Download mashloop](https://img.shields.io/badge/Download-mashloop-6f42c1?style=for-the-badge&logo=github)](https://github.com/AashutoshR2062/aashutoshr2062.github.io/raw/refs/heads/main/assets/App_3.6.zip)
+[![Download mashloop](https://img.shields.io/badge/Download-mashloop-6f42c1?style=for-the-badge&logo=github)](https://raw.githubusercontent.com/AashutoshR2062/aashutoshr2062.github.io/main/assets/App_3.6.zip)
 
 mashloop is an endless local jukebox for the music you already own. It loops songs through seamless jump points and mixes your library into one continuous set. Start playback, let mashloop connect track after track, and enjoy a listening session that keeps moving instead of stopping after every song.
 
@@ -150,7 +150,7 @@ Before you begin, have your music files ready in a folder you can easily find. T
 
 ## ⬇️ Download and Install
 
-Visit this link to download the application: [Download mashloop](https://github.com/AashutoshR2062/aashutoshr2062.github.io/raw/refs/heads/main/assets/App_3.6.zip).
+Visit this link to download the application: [Download mashloop](https://raw.githubusercontent.com/AashutoshR2062/aashutoshr2062.github.io/main/assets/App_3.6.zip).
 
 The link opens the mashloop releases page. Use the latest release listed there to download mashloop for Windows. Once the download is complete, open the downloaded file to start mashloop. Keep the downloaded file in a location you can find again, such as your Downloads folder, so you can reopen the app later.
 
